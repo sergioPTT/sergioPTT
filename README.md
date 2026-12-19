@@ -13,6 +13,7 @@ Técnico Superior en ASIR y DAW, especializado en ciberseguridad.
 
 ### 🛡️ Certificaciones
 - IT Specialist Cybersecurity
+- CCST (en curso)
 
 ### 💻 Tecnologías
 - Windows y Linux
