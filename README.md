@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**sergioPTT/sergioPTT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hola, soy Sergio Paredes 👋
 
-Here are some ideas to get you started:
+## IT Systems & Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Técnico Superior en ASIR y DAW, especializado en ciberseguridad.
+
+### 🎓 Formación
+- Administración de Sistemas Informáticos en Red
+- Desarrollo de Aplicaciones Web
+- Especialización en Ciberseguridad
+- Ethical Hacker EC-Council (en curso)
+
+### 🛡️ Certificaciones
+- IT Specialist Cybersecurity
+
+### 💻 Tecnologías
+- Windows y Linux
+- Redes TCP/IP
+- Wazuh SIEM
+- Kali Linux
+- VirtualBox
+- MITRE ATT&CK
+
+### 📂 Proyectos
+- Diseño e implementación de un SOC con Wazuh para una PYME.
+
+### 🎯 Objetivo profesional
+Busco oportunidades como técnico de sistemas o analista de ciberseguridad junior.
